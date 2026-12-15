@@ -10,9 +10,9 @@ Click any file below, then click **Download raw file** (or the download icon) on
 
 | Region | Coverage | File |
 | :--- | :--- | :--- |
-| **Western Nova Scotia** | Western & South Shore DMZs | [`NS_Hunting_Western.kmz`](./NS_Hunting_Western.kmz) |
-| **Central Nova Scotia** | Central & Mainland DMZs | [`NS_Hunting_Central.kmz`](./NS_Hunting_Central.kmz) |
-| **Cape Breton** | Cape Breton Island DMZs | [`NS_Hunting_CapeBreton.kmz`](./NS_Hunting_CapeBreton.kmz) |
+| **Western Nova Scotia** | Western & South Shore DMZs | [`Hunt_Zone_West_LayerToKML.kmz`](./ns-compliant-hunting-maps/Hunt_Zone_West_LayerToKML.kmz) |
+| **Central / Eastern Mainland** | Central & Eastern Mainland DMZs | [`Hunt_Zone_East_LayerToKML.kmz`](./ns-compliant-hunting-maps/Hunt_Zone_East_LayerToKML.kmz) |
+| **Cape Breton** | Cape Breton Island DMZs | [`Hunt_Zone_CapeBre_LayerToKML.kmz`](./ns-compliant-hunting-maps/Hunt_Zone_CapeBre_LayerToKML.kmz) |
 
 ## How to Use on Your Phone (Free)
 
@@ -25,7 +25,7 @@ Click any file below, then click **Download raw file** (or the download icon) on
 
 1. **Crown Land Cleaning & Filtering:** Isolated huntable Crown Land parcels by excluding non-huntable protected areas and removing sub-acre sliver polygons after computing geodesic areas.
 2. **Safety Setback Modeling:** Generated dissolved exclusion buffers around residential structures, schools, and road networks from Nova Scotia Topographic Database (NSTDB) layers, then executed spatial `Erase` operations to carve out compliant hunting zones.
-3. **Regional Zoning & Geometry Optimization:** Intersected compliant hunting polygons with Nova Scotia's 12 Deer Management Zones, aggregated them into three regional packs (**Western**, **Central**, and **Cape Breton**) using `Dissolve`, and applied `Simplify Polygon` tolerances (80 m) to keep file sizes lightweight for fast mobile rendering.
+3. **Regional Zoning & Geometry Optimization:** Intersected compliant hunting polygons with Nova Scotia's 12 Deer Management Zones, aggregated them into three regional packs (**Western**, **Central/Eastern Mainland**, and **Cape Breton**) using `Dissolve`, and applied `Simplify Polygon` tolerances (80 m) to keep file sizes lightweight for fast mobile rendering.
 
 ## Data Sources & Legal Disclaimer
 
