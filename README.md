@@ -1,6 +1,6 @@
 # Nova Scotia Compliant Hunting Maps (Free KMZ Packs)
 
-![Nova Scotia Compliant Hunting Zones](ns_hunting_map.png)
+![Nova Scotia Compliant Hunting Zones](Minimal%20Tabloid%20Landscape.jpg)
 
 A free, lightweight geospatial dataset and offline-ready map package for hunters in **Nova Scotia, Canada**. Built in **ArcGIS Pro** using provincial open datasets, these maps combine accessible Crown Land with statutory firearm discharge safety setbacks across Nova Scotia's 12 Deer Management Zones (DMZs 101–112)—providing a zero-cost, offline-capable alternative for field navigation in **Google Earth** and mobile GPS tools.
 
